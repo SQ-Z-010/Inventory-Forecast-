@@ -38,7 +38,7 @@ inventory-forecast/
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/huhu1123213/inventory-forecast.git
+git clone https://github.com/SQ-Z-010/inventory-forecast.git
 cd inventory-forecast
 ```
 
